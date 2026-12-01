@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Feiyang Wu (邬飞扬), a master's student in Computational Science and Engineering at Harvard University. Research in embodied AI, vision-language-action models, world models, and robotic manipulation." />
+    <meta name="author" content="Feiyang Wu" />
+    <link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <title>Feiyang Wu | 邬飞扬</title>
+</head>
+<body>
+    <div class="page">
+        <main>
+            <section id="profile" aria-labelledby="profile-name">
+                <div id="profile-pic"><img src="assets/images/profile.png" width="400" height="400" alt="Feiyang Wu" fetchpriority="high" /></div>
+                <div id="profile-intro">
+                    <h1 id="profile-name">Feiyang Wu <span lang="zh">邬飞扬</span></h1>
+                    <p id="profile-email"><a href="mailto:feiyangwu@fas.harvard.edu">feiyangwu@fas.harvard.edu</a></p>
+                    <p>I'm a master's student in Computational Science and Engineering at <a href="https://harvard.edu">Harvard University</a>.</p>
+                    <p>My research focuses on embodied artificial intelligence — vision-language-action models, world models and imitation learning — and how these methods transfer to real robotic manipulation, particularly in contact-rich settings.</p>
+                    <p>I received my undergraduate degrees through the dual-degree program of the <b>ZJU-UIUC Institute</b>: a B.S. in Computer Engineering from the University of Illinois Urbana-Champaign (High Honors) and a B.Eng. in Electronic and Computer Engineering from Zhejiang University.</p>
+                    <p>Please reach out to collaborate!</p>
+                    <p class="profile-links"><a href="assets/files/cv.pdf">CV</a> <span aria-hidden="true">/</span> <a href="https://github.com/raventhatfly">GitHub</a> <span aria-hidden="true">/</span> <a href="https://www.linkedin.com/in/feiyang-wu">LinkedIn</a> <span aria-hidden="true">/</span> <a href="https://scholar.google.com/citations?user=7d2oto0AAAAJ">Google Scholar</a></p>
+                </div>
+            </section>
+            <section class="section" id="papers" aria-labelledby="papers-heading">
+                <h2 id="papers-heading">Papers</h2>
+                <article class="research-entry">
+                <a href="https://memout-robot.github.io/" class="research-thumb"><img src="assets/images/memout.png" alt="A robot memory harness builds each decision from the task, current image, action log and visual history." loading="lazy" /></a>
+                <div class="research-copy">
+                    <h3><a href="https://memout-robot.github.io/">How Hard Are Current Robot Memory Benchmarks for Agentic Harnesses?</a></h3>
+                    <p class="authors"><b>Feiyang Wu</b>, Weirui Ye, Haonan Chen, Haoyu Chen, Jiayu Zhou, Yandong Ji, Yuejiang Liu, Yilun Du</p>
+                    <p class="publication-venue">CoRL 2026 Agentic Robotics Workshop</p>
+                    <p class="resource-links"><a href="https://memout-robot.github.io/">Website</a> <span aria-hidden="true">/</span> <a href="https://memout-robot.github.io/static/pdfs/paper.pdf?v=20261101">Paper</a> <span aria-hidden="true">/</span> <a href="https://memout-robot.github.io/#BibTeX">BibTeX</a></p>
+                    <p>A minimalist memory harness lets a VLM planner consult explicit text logs and historical images without a learned memory module, achieving 91.9% on new RoboMME instances and 95% on RMBench under fixed task guidance.</p>
+                </div>
+            </article>
+                <article class="research-entry">
+                <a href="https://visual-force.github.io/" class="research-thumb"><img src="assets/images/visual-predicted-force.jpg" alt="Contact-rich insertion guided by visually predicted force." loading="lazy" /></a>
+                <div class="research-copy">
+                    <h3><a href="https://visual-force.github.io/">Robot Learning with Visual Predicted Force</a></h3>
+                    <p class="authors">Haonan Chen*, <b>Feiyang Wu</b>*, Yuxiang Ma, Mustafa Mete, Pengfei Ye, Junxuan Shen, Cheng Zhu, Aurora Ruggeri, Kelvin Cheung, Jiayuan Mao, Edward Adelson, Jiajun Wu, Robert D. Howe, Yilun Du</p>
+                    <p class="publication-venue">Under review, ICRA 2027</p>
+                    <p class="author-note">* Co-first author</p>
+                    <p class="resource-links"><a href="https://visual-force.github.io/">Website</a> <span aria-hidden="true">/</span> <a href="https://arxiv.org/abs/2610.04741">arXiv</a> <span aria-hidden="true">/</span> <a href="https://github.com/visual-force/visual-force">Code</a></p>
+                    <p>Force-aware manipulation without force or tactile sensors, using force predicted visually from a compliant Fin Ray gripper to guide action selection.</p>
+                </div>
+            </article>
+            <article class="research-entry">
+                <a href="https://costream-simple.github.io/" class="research-thumb"><img src="assets/images/costream.png" alt="CoStream composes semantic, predictive and reactive behaviors, in contrast to pipelined and end-to-end systems." loading="lazy" /></a>
+                <div class="research-copy">
+                    <h3><a href="https://costream-simple.github.io/">CoStream: Composing Simple Behaviors for Generalizable Complex Manipulation</a></h3>
+                    <p class="authors">Haonan Chen*, Yuxiang Ma*, Stephen Tian, Xiaoshen Han, Wenlong Huang, <b>Feiyang Wu</b>, Yunzhu Li, Jiajun Wu, Edward H. Adelson, Yilun Du</p>
+                    <p class="publication-venue">In Conference on Robot Learning (CoRL), 2026</p>
+                    <p class="author-note">* Equal contribution</p>
+                    <p class="resource-links"><a href="https://costream-simple.github.io/">Website</a> <span aria-hidden="true">/</span> <a href="https://arxiv.org/abs/2606.26423">arXiv</a></p>
+                    <p>Composing semantic, predictive and reactive behaviors on a shared SE(3) interface, so that long-horizon precision manipulation emerges without per-task retraining. Evaluated on 8 real-world tasks, including precision assembly and everyday manipulation, with zero retraining between motherboard assembly subtasks.</p>
+                </div>
+            </article>
+            <article class="research-entry">
+                <a href="https://rese1f.github.io/MovieChat/" class="research-thumb"><img src="assets/images/movie-chat.png" alt="MovieChat: From Dense Token to Sparse Memory for Long Video Understanding" loading="lazy" /></a>
+                <div class="research-copy">
+                    <h3><a href="https://rese1f.github.io/MovieChat/">MovieChat: From Dense Token to Sparse Memory for Long Video Understanding</a></h3>
+                    <p class="authors">Enxin Song*, Wenhao Chai*, Guanhong Wang, Yucheng Zhang, Haoyang Zhou, <b>Feiyang Wu</b>, H. Chi, X. Guo, T. Ye, Y. Zhang, Y. Lu, J.-N. Hwang, Gaoang Wang</p>
+                    <p class="publication-venue">In Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), pp. 18221–18232, 2024</p>
+                    <p class="author-note">* Equal contribution</p>
+                    <p class="resource-links"><a href="https://rese1f.github.io/MovieChat/">Website</a> <span aria-hidden="true">/</span> <a href="https://arxiv.org/abs/2307.16449">arXiv</a> <span aria-hidden="true">/</span> <a href="https://github.com/rese1f/MovieChat">Code</a> <span aria-hidden="true">/</span> <a href="https://huggingface.co/datasets/Enxin/MovieChat-1K_train">Dataset</a> <span aria-hidden="true">/</span> <a href="https://www.youtube.com/embed/Dx5BQmgK4n8?si=FN9pLyQBN--vJBZA">Video</a></p>
+                    <p>A memory-based system for long video understanding, released with the MovieChat-1K benchmark. Cited 700+ times as of September 2026.</p>
+                </div>
+            </article>
+            </section>
+        </main>
+        <footer><p>Feiyang Wu · 邬飞扬</p></footer>
+    </div>
+</body>
+</html>

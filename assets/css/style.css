@@ -1,0 +1,70 @@
+:root {
+    --grey: rgb(90, 90, 90);
+    --blue1: rgb(2, 33, 105);
+    --pink1: #c54842;
+}
+
+* { box-sizing: border-box; }
+
+html {
+    font-family: 'Source Sans Pro', sans-serif;
+    font-weight: 300;
+    letter-spacing: 0.3px;
+    color: var(--grey);
+    line-height: 1.55;
+}
+
+body { margin: 0; background: #fff; }
+p { margin: 0 0 12px; }
+a { text-decoration: none; color: var(--pink1); }
+a:hover { text-decoration: underline; }
+a:focus-visible { outline: 2px solid var(--blue1); outline-offset: 4px; }
+h1, h2, h3 { color: var(--blue1); font-weight: 400; }
+h2 { font-size: 2em; line-height: 1.2; margin: 0 0 24px; }
+h3 { font-size: 1.12em; line-height: 1.4; margin: 0 0 5px; }
+b, strong, dt { font-weight: 600; }
+img { max-width: 100%; height: auto; }
+.page { width: 100%; max-width: 1000px; margin: 0 auto; }
+
+#profile { display: flex; align-items: flex-start; gap: 40px; padding: 50px 30px 38px; }
+#profile-pic { flex: 0 0 400px; }
+#profile-pic img { display: block; width: 400px; aspect-ratio: 1; border-radius: 2px; }
+#profile-intro { flex: 1; min-width: 0; }
+#profile-name { font-size: 2.7em; line-height: 1.2; margin: 0 0 10px; text-align: center; }
+#profile-name span { display: inline-block; }
+#profile-email { margin-bottom: 20px; text-align: center; font-size: 0.96em; }
+#profile p { margin-bottom: 16px; }
+.profile-links { text-align: center; }
+.profile-links span, .resource-links span { padding: 0 6px; color: #999; }
+
+.section { padding: 34px 30px 18px; border-top: 1px solid #ddd; }
+.research-entry { display: flow-root; margin-bottom: 34px; }
+.research-thumb { display: block; float: left; width: 320px; margin: 5px 30px 16px 0; }
+.research-thumb img { display: block; width: 100%; }
+.research-copy { overflow: hidden; }
+.research-copy h3 a { color: var(--blue1); }
+.authors { font-size: 0.95em; line-height: 1.5; margin-bottom: 6px; }
+.publication-venue { font-style: italic; margin-bottom: 4px; }
+.author-note { font-size: 0.88em; margin-bottom: 4px; }
+.resource-links { margin-bottom: 10px; font-weight: 400; }
+
+footer { border-top: 1px solid #ddd; padding: 22px 30px; text-align: center; font-size: 0.9em; }
+
+@media (max-width: 800px) {
+    #profile { gap: 28px; padding-left: 24px; padding-right: 24px; }
+    #profile-pic { flex-basis: 33%; }
+    #profile-name { font-size: 2.2em; }
+    .research-thumb { width: 35%; margin-right: 24px; }
+    .section { padding-left: 24px; padding-right: 24px; }
+}
+
+@media (max-width: 600px) {
+    #profile { display: block; padding: 36px 20px 26px; }
+    #profile-pic { width: min(280px, 100%); margin: 0 auto 26px; }
+    #profile-name { font-size: 2.4em; }
+    .section { padding: 28px 20px 12px; }
+    h2 { font-size: 1.8em; margin-bottom: 20px; }
+    .research-thumb { float: none; width: 100%; max-width: 400px; margin: 0 auto 18px; }
+    .research-copy { overflow: visible; }
+    .research-entry { margin-bottom: 32px; }
+}
