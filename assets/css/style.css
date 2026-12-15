@@ -40,7 +40,8 @@ img { max-width: 100%; height: auto; }
 .section { padding: 34px 30px 18px; border-top: 1px solid #ddd; }
 .research-entry { display: flow-root; margin-bottom: 34px; }
 .research-thumb { display: block; float: left; width: 320px; margin: 5px 30px 16px 0; }
-.research-thumb img { display: block; width: 100%; }
+.research-thumb img,
+.research-thumb video { display: block; width: 100%; height: auto; }
 .research-copy { overflow: hidden; }
 .research-copy h3 a { color: var(--blue1); }
 .authors { font-size: 0.95em; line-height: 1.5; margin-bottom: 6px; }
